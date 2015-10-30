@@ -1,5 +1,12 @@
 Welcome to the D2Refine wiki!
 
+## Action Items
+* build OpenRefine reconciliation services based on CTS2 services
+* look into TCGA data dictionary and data and export them to i2b2 database table formats
+* Modular extensions
+  * d2refine-adl
+  * d2refine-cts2
+  * d2refine-i2b2
 
 ## Useful Links
 * NCIT CTS2 servcies: http://lexevs63cts2.nci.nih.gov/lexevscts2/codesystem/NCI_Thesaurus/version/15.09d/entity/C106950
