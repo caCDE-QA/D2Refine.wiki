@@ -1,6 +1,6 @@
 Welcome to the D2Refine wiki!
 
-## Action Items
+## Action Items (October 30, 2015)
 * build OpenRefine reconciliation services based on CTS2 services
 * look into TCGA data dictionary and data and export them to i2b2 database table formats
 * Modular extensions
