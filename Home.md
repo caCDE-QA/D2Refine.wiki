@@ -4,7 +4,7 @@ Welcome to the D2Refine wiki!
 * build OpenRefine reconciliation services based on CTS2 services
 * look into TCGA data dictionary and data and export them to i2b2 database table formats
 * Modular extensions
-  * d2refine-adl
+  * d2refine-adl - bugs to fix 1) cimi mini rm 2) export errors
   * d2refine-cts2
   * d2refine-i2b2
 
