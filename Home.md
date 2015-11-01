@@ -11,10 +11,12 @@ Welcome to the D2Refine wiki!
 ### Reconciliation Services
 * reconcile-csv: https://github.com/okfn/reconcile-csv
 * http://okfnlabs.org/reconcile-csv/
+
+```xml
 * java -Xmx2g -jar reconcile-csv-0.1.2.jar <CSV-File> <Search Column> <ID Column> 
 * http://localhost:8000/reconcile
 * cell.recon.match.id 
-```xml
+
 $ java -Xmx2g -jar reconcile-csv-0.1.2.jar clinical_ug_ov-curated.csv tcga_name ncit_code
 Starting CSV Reconciliation service
 Point refine to http://localhost:8000 as reconciliation service
