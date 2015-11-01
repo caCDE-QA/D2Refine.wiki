@@ -8,6 +8,21 @@ Welcome to the D2Refine wiki!
   * d2refine-cts2
   * d2refine-i2b2
 
+### Reconciliation Services
+* reconcile-csv: https://github.com/okfn/reconcile-csv
+* http://okfnlabs.org/reconcile-csv/
+* java -Xmx2g -jar reconcile-csv-0.1.2.jar <CSV-File> <Search Column> <ID Column> 
+* http://localhost:8000/reconcile
+* cell.recon.match.id 
+```xml
+$ java -Xmx2g -jar reconcile-csv-0.1.2.jar clinical_ug_ov-curated.csv tcga_name ncit_code
+Starting CSV Reconciliation service
+Point refine to http://localhost:8000 as reconciliation service
+2015-11-01 00:38:48.548:INFO:oejs.Server:jetty-7.x.y-SNAPSHOT
+2015-11-01 00:38:48.579:INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8000
+
+```
+
 ## Useful Links
 * NCIT CTS2 servcies: http://lexevs63cts2.nci.nih.gov/lexevscts2/codesystem/NCI_Thesaurus/version/15.09d/entity/C106950
 * MDHT https://projects.eclipse.org/proposals/model-driven-health-tools
