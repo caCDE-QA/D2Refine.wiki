@@ -1,5 +1,14 @@
 Welcome to the D2Refine wiki!
 
+## Action Items (November 3, 2015)
+* convert TCGA data dictionaries into ADL
+  * http://tcga-data.nci.nih.gov/docs/xsd/BCR/tcga.nci/bcr/xml/clinical/pharmaceutical/2.6/TCGA_BCR.Pharmaceutical.xsd
+  * http://tcga-data.nci.nih.gov/docs/xsd/BCR/tcga.nci/bcr/xml/clinical/
+* Use ADL as a standard interface to generate i2b2 ontology for each data model
+  * need to retrieve codes of permissible values using the sparql endpoint at http://mayo-4store.cloudapp.net:8000/test/
+  * need to test i2b2 ontology in an i2b2 instance
+
+
 ## Action Items (October 30, 2015)
 * build OpenRefine reconciliation services based on CTS2 services
 * look into TCGA data dictionary and data and export them to i2b2 database table formats
