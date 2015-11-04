@@ -37,6 +37,9 @@ Point refine to http://localhost:8000 as reconciliation service
 ## Useful Links
 * NCIT CTS2 servcies: http://lexevs63cts2.nci.nih.gov/lexevscts2/codesystem/NCI_Thesaurus/version/15.09d/entity/C106950
 * MDHT https://projects.eclipse.org/proposals/model-driven-health-tools
+* http://help.eclipse.org/luna/index.jsp
+* http://download.eclipse.org/modeling/mdt/uml2/javadoc/5.0.0/
+* http://wiki.eclipse.org/MDT-UML2#Articles
 * OpenRefine: https://www.newschallenge.org/challenge/data/entries/improve-openrefine-s-extensibility-with-data-repository-and-processing-services
 * OpenDataRise: https://github.com/opendatatrentino/OpenDataRise
 * OpenDataRise Video: https://drive.google.com/file/d/0B3zPB8ad298hMHotTzhoQ3ozWjQ/view
