@@ -4,13 +4,14 @@ D2Refine wiki
 tool called [__OpenRefine__](www.openrefine.org).  __OpenRefine__ (formerly Google Refine) is designed to work with complex messy data and to transform it from one form to another. The most powerful feature of OpenRefine is its simple spreadsheet like interface and able to work bidirectionally with most common data storage format like Comma Separated Values (CSV), Microsoft Excel and XML.  
 
 D2Refine leverages OpenRefine's simple interface and hides complex transformations and reconciliation mechanisms from user and provides an easy way to view data dictionaries and to standardize them using standard controlled terminologies.  
-
+* [D2Refine User Guide](https://github.com/caCDE-QA/D2Refine/wiki/User-Guide)
 * [Installation](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Installation)
 * [Development Environment](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Development)
 * [Data Dictionaries](https://github.com/caCDE-QA/D2Refine/wiki/Data-Dictionaries)
-* [D2Refine User Guide](https://github.com/caCDE-QA/D2Refine/wiki/User-Guide)
+* [CTS2 Services](https://github.com/caCDE-QA/D2Refine/wiki/CTS2-Services)
 
-Current State 
+
+Current State
 -------------
 As of August 2016, D2Refine offers transformations to [Archetype Definition Language (ADL)](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) but soon it will provide complete implementation for [Archetype Modeling Language (AML)](http://www.omg.org/spec/AML) too.
 
