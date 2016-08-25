@@ -1,5 +1,5 @@
-D2Refine Development Environment Setup
---------------------------------------
+Setup
+-----
 NOTE:  *If you need help during setting up your development environment, please send an email to - [Deepak Sharma](mailto:sharma.deepak2@mayo.edu)*  
 
 1. Follow the OpenRefine Setup instructions in [Developer's Guide](https://github.com/OpenRefine/OpenRefine/wiki/Developers-Guide).
