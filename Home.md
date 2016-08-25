@@ -1,11 +1,9 @@
-D2Refine wiki
-=============
 **D2Refine** - stands for *Data Dictionary (DD) Refine*, is a platform on top of an open-source
 tool called [__OpenRefine__](www.openrefine.org).  __OpenRefine__ (formerly Google Refine) is designed to work with complex messy data and to transform it from one form to another. The most powerful feature of OpenRefine is its simple spreadsheet like interface and able to work bidirectionally with most common data storage format like Comma Separated Values (CSV), Microsoft Excel and XML.  
 
-D2Refine leverages OpenRefine's simple interface and hides complex transformations and reconciliation mechanisms from user and provides an easy way to view data dictionaries and to standardize them using standard controlled terminologies.  
+D2Refine leverages OpenRefine's simple interface and hides complex transformations and reconciliation mechanisms from user and provides an easy way to view data dictionaries and to standardize them using standard controlled terminologies. 
+* [Installation](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Installation) 
 * [D2Refine User Guide](https://github.com/caCDE-QA/D2Refine/wiki/User-Guide)
-* [Installation](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Installation)
 * [Development Environment](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Development)
 * [Data Dictionaries](https://github.com/caCDE-QA/D2Refine/wiki/Data-Dictionaries)
 * [CTS2 Services](https://github.com/caCDE-QA/D2Refine/wiki/CTS2-Services)
