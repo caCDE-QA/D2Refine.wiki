@@ -7,6 +7,7 @@ D2Refine leverages OpenRefine's simple interface and hides complex transformatio
 
 * [Installation](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Installation)
 * [Development Environment](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Development)
+* [Data Dictionaries](https://github.com/caCDE-QA/D2Refine/wiki/Data-Dictionaries)
 
 Current State
 -------------
