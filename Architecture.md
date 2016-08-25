@@ -1,6 +1,6 @@
-**D2Refine Architechture**  
+**D2Refine Architecture**  
 
-![D2Refine Architechture](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/D2RefineArch.png)  
+![D2Refine Architecture](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/D2RefineArch.png)  
 
 ------
 
