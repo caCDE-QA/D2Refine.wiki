@@ -9,9 +9,9 @@ D2Refine leverages OpenRefine's simple interface and hides complex transformatio
 * [Development Environment](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Development)
 * [Data Dictionaries](https://github.com/caCDE-QA/D2Refine/wiki/Data-Dictionaries)
 
-Current State
+Current State 
 -------------
-At this time, D2Refine offers transformations to [Archetype Definition Language (ADL)](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) but soon it will provide complete implementation for [Archetype Modeling Language (AML)](http://www.omg.org/spec/AML) too.
+As of August 2016, D2Refine offers transformations to [Archetype Definition Language (ADL)](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) but soon it will provide complete implementation for [Archetype Modeling Language (AML)](http://www.omg.org/spec/AML) too.
 
 D2Refine can be configured to work with any standard [Common Terminology Services 2 (CTS2)] (http://informatics.mayo.edu/cts2/index.php/Main_Page) service. A CTS2 service can provide the terminologies to standardize the data dictionary elements.  This process is called *Terminology Binding*.
 
