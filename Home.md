@@ -3,7 +3,7 @@ tool called [__OpenRefine__](www.openrefine.org).  __OpenRefine__ (formerly Goog
 
 D2Refine leverages OpenRefine's simple interface and hides complex transformations and reconciliation mechanisms from user and provides an easy way to view data dictionaries and to standardize them using standard controlled terminologies. 
 * [Installation](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Installation) 
-* [D2Refine User Guide](https://github.com/caCDE-QA/D2Refine/wiki/User-Guide)
+* [__D2Refine User Guide__](https://github.com/caCDE-QA/D2Refine/wiki/User-Guide)
 * [Development Environment](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Development)
 * [Data Dictionaries](https://github.com/caCDE-QA/D2Refine/wiki/Data-Dictionaries)
 * [CTS2 Services](https://github.com/caCDE-QA/D2Refine/wiki/CTS2-Services)
