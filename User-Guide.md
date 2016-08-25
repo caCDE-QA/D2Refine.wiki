@@ -1,0 +1,1 @@
+This page describes how to use D2Refine Platform for viewing and transforming data dictionaries into clinical models.
