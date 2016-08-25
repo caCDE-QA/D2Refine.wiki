@@ -2,7 +2,7 @@
 tool called [__OpenRefine__](www.openrefine.org).  __OpenRefine__ (formerly Google Refine) is designed to work with complex messy data and to transform it from one form to another. The most powerful feature of OpenRefine is its simple spreadsheet like interface and able to work bidirectionally with most common data storage format like Comma Separated Values (CSV), Microsoft Excel and XML.  
 
 D2Refine leverages OpenRefine's simple interface and hides complex transformations and reconciliation mechanisms from user and provides an easy way to view data dictionaries and to standardize them using standard controlled terminologies. 
-* [Installation](https://github.com/caCDE-QA/D2Refine/wiki/D2Refine-Installation) 
+* [Installation](https://github.com/caCDE-QA/D2Refine/wiki/Installation) 
 * [__D2Refine User Guide__](https://github.com/caCDE-QA/D2Refine/wiki/User-Guide)
 * [Development Environment](https://github.com/caCDE-QA/D2Refine/wiki/Development-Environment)
 * [Data Dictionaries](https://github.com/caCDE-QA/D2Refine/wiki/Data-Dictionaries)
