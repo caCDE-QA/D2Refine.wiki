@@ -1,4 +1,4 @@
-The three popular data dictionaries studied for their standardization and harmonization and development of a Standard Template inspired from ADL and AML formalisms.
+The three popular data dictionaries studied for their standardization, harmonization and development of a Standard Template.  The Standard Template is inspired from CIMI AML's UML Profiles for Constraint, Reference Model and Terminology Bindings.
 - [dbGAP](http://www.ncbi.nlm.nih.gov/gap) - The database of Genotypes and Phenotypes
   * Either search at main page https://www.ncbi.nlm.nih.gov/gap or use the advanced search page at https://www.ncbi.nlm.nih.gov/projects/gapsolr/facets.html
   * The dataset definition of a dbGAP study can be found by clicking on *Datasets* tab on the study page.
