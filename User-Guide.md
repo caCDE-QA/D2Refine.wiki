@@ -6,3 +6,4 @@ D2Refine works with data dictionaries, which comes from various formats that Ope
 
 -  Once D2Refine is installed and configured, it should be accessible using the URL and default port of 3333 (The URL might be different if it is installed on a server with changed port number. Please consult the system administrator in that case).  
 ![OpenRefine URL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/OpenRefine_URL.png)
+- next
