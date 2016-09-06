@@ -24,5 +24,15 @@ __Getting Data Dictionary content__
 __Terminology Binding with CTS2 Services__
 
 - D2Refine leverages the reconciliation feature of OpenRefine. Column values could be standardized with controlled terminologies through CTS2 Reconciliation Services.
+The context menu for reconciliation can help *bind* a cell value to a term in controlled terminology.
 
 > ![Reconciliation Menu](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Reconcile_menu.png)
+
+- D2Refine comes with a default CTS2 Reconciliation Service named *D2Refine*.  This service is configured for [NCI LexEVS CTS2 Services](https://wiki.nci.nih.gov/display/LexEVS/LexEVS+6.x+CTS2).
+
+> ![Reconciliation Dialog](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Reconcile_Dialog.png)
+
+- Upon pressing the *Start Reconciling* button, D2Refine's CTS2 Reconciliation Service for the chosen column
+
+> ![Reconciliation Progress1](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Reconciliation.png)
+> ![Reconciliation Progress1](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Reconciliation2.png)
