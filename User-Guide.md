@@ -52,6 +52,10 @@ The context menu for reconciliation can help *bind* a cell value to a term in co
 
 > ![Custom Reconciliation Service](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/AddCTS2Service.png)
 
-- All it needs is a name of the service and a *base URL* of the CTS2 Service:
+- All it needs is a name of the CTS2 service and its *base URL*:
 
 > ![Custom Reconciliation Service](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/AddCTS2Service2.png)
+
+- Once saved it shows up a new reconciliation service:
+
+> ![Custom Reconciliation Service2](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/AddCTS2Service3.png)
