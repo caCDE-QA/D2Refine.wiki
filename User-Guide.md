@@ -4,5 +4,5 @@ The user of D2Refine plugins should have knowledge of OpenRefine and how to load
 
 D2Refine works with data dictionaries, which comes from various formats that OpenRefine supports. Following example uses a dbGAP data dictionary, using its URL, to create an OpenRefine project. It is standardized using reconciliation features of OpenRefine and then transformed into a clinical model and eventually exported as a model described in OpenEHR's [Archetype Definition Language (ADL)](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) format.  Even though the example also includes the same model in OMG [Archetype Modeling Language (AML)](http://www.omg.org/spec/AML), translating a data dictionary into AML model still being implemented.
 
--  Once D2Refine is installed and configured, it should be accessible using the URL and default port of 3333 (The URL might be different if it is installed on a server with changed port number. Please consult the system administrator in that case).
+-  Once D2Refine is installed and configured, it should be accessible using the URL and default port of 3333 (The URL might be different if it is installed on a server with changed port number. Please consult the system administrator in that case).  
 ![OpenRefine URL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/OpenRefine_URL.png)
