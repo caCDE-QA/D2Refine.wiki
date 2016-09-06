@@ -48,6 +48,8 @@ The context menu for reconciliation can help *bind* a cell value to a term in co
 
 > ![Custom Search](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SearchMatchRequest.png)
 
+__Adding a CTS2 reconciliation service__
+
 - D2Refine plugin allows any CTS2 Service to be added as a reconciliation service.
 
 > ![Custom Reconciliation Service](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/AddCTS2Service.png)
@@ -56,6 +58,12 @@ The context menu for reconciliation can help *bind* a cell value to a term in co
 
 > ![Custom Reconciliation Service](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/AddCTS2Service2.png)
 
-- Once saved it shows up a new reconciliation service:
+- Once saved it shows up a new reconciliation service, which can be used to reconcile cell values to the newly added CTS2 Service:
 
 > ![Custom Reconciliation Service2](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/AddCTS2Service3.png)
+
+__Transforming into a CIMI ADL/AML archetype__
+
+A data dictionary can be transformed and exported in CIMI formalism of describing it as a model. At this time a data dictionary can be exported as ADL model (one of the approved formalism by CIMI).  The model can be represented using either OpenEHR Reference Model or CIMI's own CIMI Reference Model.
+
+> ![ADL Export](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ExportMenu.png)
