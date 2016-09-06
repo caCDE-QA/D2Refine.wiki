@@ -37,6 +37,7 @@ The context menu for reconciliation can help *bind* a cell value to a term in co
 > ![Reconciliation Progress1](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Reconciliation.png)
 
 - The reconciliation process returns with matches based on their *similarity* score. Current implementation calculates scores of matching of the phrase text (cell value) with its occurrence in term's name or it description text.  The strength of match is determined by the [Levenshtein Algorithm](http://www.levenshtein.net) as implemented by Apache [Lucene](http://lucene.apache.org) (which provides the default implementation of this algorithm for LexEVS CTS2 Service).
+
 > ![Reconciliation Progress1](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Matches1.png)
 
 - Term binding is displayed by the vocabulary term text overlaying the original cell value:
