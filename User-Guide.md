@@ -10,4 +10,4 @@ D2Refine works with data dictionaries, which comes from various formats that Ope
 
 - Create a project using URL of a data dictionary. A project can also be created by importing the document (in supported formats like Microsoft Excel, Comma (or Tab) Separated Values (CSV) Files etc.)
 
- > ![Create Project with dbGAP DD URL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Create_Project_URL.png)
+> ![Create Project with dbGAP DD URL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/Create_Project_URL.png)
