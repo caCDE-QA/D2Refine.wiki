@@ -1,1 +1,9 @@
-Here we discuss how a Data Dictionary transformed into a CIMI Model.
+There are some common types of constraints that data dictionary employs to describe data. These data dictionary constraints are transformed into constraints of the *archetype*. An archetype is a set of constraints on a Reference Model (RM) class.  Following are some of the common constraint types and how they are represented in ADL and AML.
+
+** Simple Constraint **
+
+A Simple constraint could be just plain definition of a variable along with its type. For example an *identifier of a subject* can be represented simply by just employing the RM Class *IDENTIFIER*.
+
+> ![Simple Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SimpleConstraint_ADL.png)
+
+> ![Simple Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SimpleConstraintAML.png)
