@@ -6,4 +6,7 @@ A Simple constraint could be just plain definition of a variable along with its 
 
 > ![Simple Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SimpleConstraint_ADL.png)
 
+And in AML same constraint is represented in a UML diagram:
+
+
 > ![Simple Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SimpleConstraintAML.png)
