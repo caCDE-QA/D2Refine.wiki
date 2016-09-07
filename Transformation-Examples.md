@@ -6,7 +6,18 @@ A Simple constraint could be just plain definition of a variable along with its 
 
 > ![Simple Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SimpleConstraint_ADL.png)
 
-And in AML same constraint is represented in a UML diagram:
+and in AML same constraint is represented in a UML diagram:
 
 
 > ![Simple Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/SimpleConstraintAML.png)
+
+__Variable Value/Range Constraint__
+
+A variable can be defined to have encoded values or values that fall in a particular value range.
+
+> ![Variable Range Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/VariableRangeADL.png)
+
+and in AML:
+
+
+> ![Variable Range Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/VariableRangeAML.png)
