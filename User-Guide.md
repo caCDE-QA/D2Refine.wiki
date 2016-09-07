@@ -66,4 +66,4 @@ __Transforming into a CIMI ADL/AML archetype__
 
 A data dictionary can be transformed and exported in CIMI formalism of describing it as a model. At this time a data dictionary can be exported as ADL model (one of the approved formalism by CIMI).  The model can be represented using either OpenEHR Reference Model or CIMI's own CIMI Reference Model.
 
-> ![ADL Export](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ExportMenu.png)
+> ![ADL Export](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ExportExtensions.png)
