@@ -21,3 +21,14 @@ and in AML - a similar example (different from the ADL example above) for Patien
 
 
 > ![Variable Range Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/VariableRangeAML.png)
+
+__Value Set Constraint__
+
+The values of a variable can come from encoded set (Value Set) of values (permissible values).
+
+> ![Value-Set Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ValueSetADL.png)
+
+and in AML - a similar example (different from the ADL example above) for Patient Age with a range [33..99]:
+
+
+> ![Value-Set Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ValueSetAML.png)
