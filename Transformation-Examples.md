@@ -28,7 +28,21 @@ The values of a variable can come from encoded set (Value Set) of values (permis
 
 > ![Value-Set Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ValueSetADL.png)
 
-and in AML - a similar example (different from the ADL example above) for Patient Age with a range [33..99]:
+and in AML (The ComplexObjectConstraint id0.2 is bound to a value-set in term definitions):
 
 
 > ![Value-Set Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ValueSetAML.png)
+
+__Term Bindings__
+
+The Terms are defined as text labels which are bound to resource identifiers - *URIs* of terms from controller terminologies. These term bindings provide the semantics to the text of the terms used in data dictionary definition.
+
+> ![Term Definitions ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/TermDefADL.png)
+
+and in AML - Term definitions and bindings are represented as UML Enumerations:
+
+
+> ![Term Definitions AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/TermDefAML.png)
+
+
+> ![Term Bindings AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/TermBindingAML.png)
