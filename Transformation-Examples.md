@@ -17,7 +17,7 @@ A variable can be defined to have encoded values or values that fall in a partic
 
 > ![Variable Range Constraint ADL](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/VariableRangeADL.png)
 
-and in AML (a similar example with different range (than the example shown) from 33 to 99):
+and in AML - a similar example (different from the ADL example above) for Patient Age with a range [33..99]:
 
 
 > ![Variable Range Constraint AML](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/VariableRangeAML.png)
