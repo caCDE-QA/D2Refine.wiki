@@ -1,0 +1,1 @@
+The D2Refine Export Extension allows export of data dictionary into CIMI Models using two Reference Models:
