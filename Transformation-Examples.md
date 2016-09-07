@@ -1,0 +1,1 @@
+Here we discuss how a Data Dictionary transformed into a CIMI Model.
