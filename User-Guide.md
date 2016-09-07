@@ -68,4 +68,4 @@ A data dictionary can be transformed and exported in CIMI formalism of describin
 
 > ![Export Extensions](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ExportExtensions.png)
 
-> ![Export Menu](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ExportMenu.png =400x400)
+> ![Export Menu](https://github.com/caCDE-QA/D2Refine/blob/master/docs/img/ExportMenu.png)
