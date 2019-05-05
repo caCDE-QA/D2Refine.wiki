@@ -13,7 +13,7 @@ Current State
 -------------
 As of August 2016, D2Refine offers transformations to [Archetype Definition Language (ADL)](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) but soon it will provide complete implementation for [Archetype Modeling Language (AML)](http://www.omg.org/spec/AML) too.
 
-D2Refine can be configured to work with any standard [Common Terminology Services 2 (CTS2)] (http://informatics.mayo.edu/cts2/index.php/Main_Page) service. A CTS2 service can provide the terminologies to standardize the data dictionary elements.  This process is called *Terminology Binding*.
+D2Refine can be configured to work with any standard [Common Terminology Services 2 (CTS2)] (https://www.omg.org/cts2/index.htm) service. A CTS2 service can provide the terminologies to standardize the data dictionary elements.  This process is called *Terminology Binding*.
 
 Resources
 ---------
